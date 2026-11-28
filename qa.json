@@ -1,0 +1,46 @@
+[
+	{
+		"feature": "live-query",
+		"caption": "Live md-table-query code block filtering and sorting Markdown tables in the active folder.",
+		"note": "Expenses Dashboard.md",
+		"wait": 900
+	},
+	{
+		"feature": "query-explorer",
+		"caption": "Interactive Table query explorer modal with live results and Pro upgrade card.",
+		"note": "Expenses Dashboard.md",
+		"commands": ["markdown-table-query:open-query-explorer"],
+		"wait": 900,
+		"after": "document.querySelector('.modal-close-button')?.click()"
+	},
+	{
+		"feature": "what-pro",
+		"caption": "What Pro adds modal with interactive demos for GROUP BY, joins, CSV export, and inline SVG charts.",
+		"note": "Expenses Dashboard.md",
+		"commands": ["markdown-table-query:what-pro-adds"],
+		"wait": 900,
+		"after": "document.querySelector('.modal-close-button')?.click()"
+	},
+	{
+		"feature": "demo",
+		"caption": "Walkthrough of live Markdown table queries, explorer modal, and Pro demos.",
+		"frames": [
+			{
+				"note": "Expenses Dashboard.md",
+				"hold": 1400
+			},
+			{
+				"note": "Expenses Dashboard.md",
+				"commands": ["markdown-table-query:open-query-explorer"],
+				"hold": 1400
+			},
+			{
+				"note": "Expenses Dashboard.md",
+				"eval": "document.querySelector('.modal-close-button')?.click()",
+				"commands": ["markdown-table-query:what-pro-adds"],
+				"hold": 1400
+			}
+		],
+		"after": "document.querySelector('.modal-close-button')?.click()"
+	}
+]

@@ -1,0 +1,11 @@
+{
+	"id": "markdown-table-query",
+	"name": "Markdown Table Query",
+	"version": "1.0.0",
+	"changes": [
+		"Supports type-aware numeric, ISO date, and string comparisons across FROM, WHERE, SELECT, SORT."
+	],
+	"tip": "",
+	"thanks": "Thank you for using Markdown Table Query.",
+	"related": []
+}

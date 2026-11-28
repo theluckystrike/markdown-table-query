@@ -1,0 +1,11 @@
+{
+	"id": "markdown-table-query",
+	"name": "Markdown Table Query",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Query, filter, sort, and summarize Markdown tables across your vault with live code blocks and modals.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike",
+	"isDesktopOnly": false
+}
