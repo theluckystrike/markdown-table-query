@@ -70,7 +70,7 @@ Core Markdown table extraction, active-folder `md-table-query` code blocks, the 
 - Export any query result to RFC-4180 CSV or formatted JSON by copying to the clipboard or saving into your vault.
 - Render live inline SVG bar and line summary charts from query results and reuse saved query templates.
 
-Sponsor $5 a month, or $15 once. When you have paid $15 in total, Pro stays on.
+Sponsor $9 a month, or $29 once. When you have paid $29 in total, Pro stays on.
 
 Run the `What Pro adds` command to test interactive in-memory demos of all four Pro features before sponsoring.
 
@@ -94,7 +94,7 @@ Yes. Table parsing, querying, joining, aggregation, SVG chart rendering, and CSV
 
 ## Payment, account and network
 
-The core features are free. Pro features need a GitHub Sponsors sponsorship of theluckystrike: $5 a month or more, or $15 once. A total payment of $15 meets the payment requirement for Pro without further payment. Sign-in and the checks below still apply. Your notes stay readable and editable with or without Pro.
+The core features are free. Pro features need a GitHub Sponsors sponsorship of theluckystrike: $9 a month or more, or $29 once. A total payment of $29 meets the payment requirement for Pro without further payment. Sign-in and the checks below still apply. Your notes stay readable and editable with or without Pro.
 
 [One payment turns on Pro in every NoteMods plugin](https://notemods.com/pro/).
 
